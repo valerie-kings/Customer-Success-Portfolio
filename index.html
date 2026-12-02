@@ -43,6 +43,7 @@
     }
   </script>
   <style>
+    html { scroll-padding-top: 4.5rem; }
     body {
       background-color: #F8FAFC;
       color: #0F172A;
@@ -60,32 +61,45 @@
 
   <!-- Navigation -->
   <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
-    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-      <a href="#" class="font-heading font-bold text-lg tracking-tight text-navy flex items-center gap-2.5">
-        <span class="w-8 h-8 rounded-lg bg-navy text-white flex items-center justify-center text-sm font-extrabold">CK</span>
-        <span>Chinenye Valerie Kings</span>
+    <div class="max-w-6xl mx-auto px-5 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#" class="font-heading font-bold text-base sm:text-lg tracking-tight text-navy flex items-center gap-2.5 min-w-0">
+        <span class="w-8 h-8 shrink-0 rounded-lg bg-navy text-white flex items-center justify-center text-sm font-extrabold">CK</span>
+        <span class="truncate">Chinenye Valerie Kings</span>
       </a>
-      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600" aria-label="Primary">
         <a href="#about" class="hover:text-teal transition">About</a>
         <a href="#impact" class="hover:text-teal transition">Impact</a>
         <a href="#case-studies" class="hover:text-teal transition">Case Studies</a>
         <a href="#experience" class="hover:text-teal transition">Experience</a>
-        <a href="#skills" class="hover:text-teal transition">Skills &amp; Tools</a>
+        <a href="#skills" class="hover:text-teal transition">Skills</a>
         <a href="#toolbox" class="hover:text-teal transition">Toolbox</a>
         <a href="#contact" class="px-4 py-2 rounded-lg bg-teal text-white font-semibold hover:bg-teal-dark transition shadow-sm">Contact Me</a>
       </nav>
+      <button id="menu-btn" type="button" class="lg:hidden shrink-0 w-10 h-10 rounded-lg border border-slate-200 text-navy flex items-center justify-center focus:outline-none focus-visible:ring-2 focus-visible:ring-teal" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg id="menu-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg id="menu-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
     </div>
+    <nav id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white px-5 sm:px-6 pb-4 max-h-[calc(100vh-4rem)] overflow-y-auto" aria-label="Mobile">
+      <a href="#about" class="block py-3 text-sm font-medium text-slate-700 hover:text-teal border-b border-slate-100">About</a>
+      <a href="#impact" class="block py-3 text-sm font-medium text-slate-700 hover:text-teal border-b border-slate-100">Impact</a>
+      <a href="#case-studies" class="block py-3 text-sm font-medium text-slate-700 hover:text-teal border-b border-slate-100">Case Studies</a>
+      <a href="#experience" class="block py-3 text-sm font-medium text-slate-700 hover:text-teal border-b border-slate-100">Experience</a>
+      <a href="#skills" class="block py-3 text-sm font-medium text-slate-700 hover:text-teal border-b border-slate-100">Skills</a>
+      <a href="#toolbox" class="block py-3 text-sm font-medium text-slate-700 hover:text-teal border-b border-slate-100">Toolbox</a>
+      <a href="#contact" class="mt-4 block text-center px-4 py-3 rounded-lg bg-teal text-white text-sm font-semibold hover:bg-teal-dark transition">Contact Me</a>
+    </nav>
   </header>
 
   <!-- Hero Section -->
-  <section class="pt-14 pb-20 md:pt-20 md:pb-24 px-6">
+  <section class="pt-10 pb-12 md:pt-20 md:pb-16 px-5 sm:px-6">
     <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-12 items-center">
       <div class="md:col-span-7 space-y-6">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-light/70 text-teal-dark text-xs font-semibold uppercase tracking-wider">
-          <span class="w-2 h-2 rounded-full bg-teal"></span>
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-2xl sm:rounded-full bg-teal-light/70 text-teal-dark text-[11px] sm:text-xs font-semibold uppercase tracking-wider">
+          <span class="w-2 h-2 shrink-0 rounded-full bg-teal"></span>
           Customer Success &bull; Client Onboarding &bull; Customer Experience
         </div>
-        <h1 class="text-4xl md:text-5xl font-extrabold text-navy leading-[1.15] tracking-tight">
+        <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-navy leading-[1.15] tracking-tight">
           Driving Customer Retention, Seamless Onboarding &amp; Sustainable Account Growth.
         </h1>
         <p class="text-base md:text-lg text-slate-600 leading-relaxed max-w-2xl">
@@ -126,7 +140,7 @@
   </section>
 
   <!-- About Me & Transition to CSM -->
-  <section id="about" class="py-20 px-6 scroll-mt-16">
+  <section id="about" class="py-14 md:py-20 px-5 sm:px-6 scroll-mt-16">
     <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-12">
 
       <!-- About Me -->
@@ -216,7 +230,7 @@
   </section>
 
   <!-- Verified Career & Project Metrics -->
-  <section id="impact" class="py-12 bg-white border-y border-slate-200/80 px-6">
+  <section id="impact" class="py-10 md:py-12 bg-white border-y border-slate-200/80 px-5 sm:px-6">
     <div class="max-w-6xl mx-auto">
       <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
         <div class="p-5 rounded-xl bg-alabaster border border-slate-200/70">
@@ -244,7 +258,7 @@
   </section>
 
   <!-- 4 Strategic Case Studies -->
-  <section id="case-studies" class="py-20 px-6">
+  <section id="case-studies" class="py-14 md:py-20 px-5 sm:px-6">
     <div class="max-w-6xl mx-auto">
       <div class="max-w-3xl mb-12">
         <span class="text-xs font-bold uppercase tracking-wider text-teal">Applied Strategy &amp; Execution</span>
@@ -258,7 +272,7 @@
       <div class="grid md:grid-cols-2 gap-8">
 
         <!-- Case Study 1: Akwete Pay -->
-        <article data-case="akwete" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open full breakdown: Akwete Pay" class="group cursor-pointer bg-white rounded-2xl border border-slate-200 p-7 flex flex-col justify-between shadow-sm hover:shadow-md hover:border-teal/60 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2">
+        <article data-case="akwete" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open full breakdown: Akwete Pay" class="group cursor-pointer bg-white rounded-2xl border border-slate-200 p-5 sm:p-7 flex flex-col justify-between shadow-sm hover:shadow-md hover:border-teal/60 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2">
           <div>
             <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
               <span class="px-3 py-1 rounded-full bg-teal-light text-teal-dark text-xs font-semibold">FinTech &bull; Merchant Recovery</span>
@@ -295,7 +309,7 @@
         </article>
 
         <!-- Case Study 2: Brightwell Learning x Cedar Valley Health -->
-        <article data-case="brightwell" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open full breakdown: Brightwell Learning and Cedar Valley Health" class="group cursor-pointer bg-white rounded-2xl border border-slate-200 p-7 flex flex-col justify-between shadow-sm hover:shadow-md hover:border-teal/60 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2">
+        <article data-case="brightwell" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open full breakdown: Brightwell Learning and Cedar Valley Health" class="group cursor-pointer bg-white rounded-2xl border border-slate-200 p-5 sm:p-7 flex flex-col justify-between shadow-sm hover:shadow-md hover:border-teal/60 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2">
           <div>
             <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
               <span class="px-3 py-1 rounded-full bg-teal-light text-teal-dark text-xs font-semibold">Healthcare SaaS &bull; Expansion</span>
@@ -332,7 +346,7 @@
         </article>
 
         <!-- Case Study 3: Okonkwo FinTech Solutions -->
-        <article data-case="okonkwo" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open full breakdown: Okonkwo FinTech BukkiBooks" class="group cursor-pointer bg-white rounded-2xl border border-slate-200 p-7 flex flex-col justify-between shadow-sm hover:shadow-md hover:border-teal/60 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2">
+        <article data-case="okonkwo" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open full breakdown: Okonkwo FinTech BukkiBooks" class="group cursor-pointer bg-white rounded-2xl border border-slate-200 p-5 sm:p-7 flex flex-col justify-between shadow-sm hover:shadow-md hover:border-teal/60 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2">
           <div>
             <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
               <span class="px-3 py-1 rounded-full bg-teal-light text-teal-dark text-xs font-semibold">Cloud Accounting &bull; Health Scoring</span>
@@ -369,7 +383,7 @@
         </article>
 
         <!-- Case Study 4: Sunrise Digital MFB & Pepagora -->
-        <article data-case="sunrise" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open full breakdown: Sunrise Digital MFB and Pepagora" class="group cursor-pointer bg-white rounded-2xl border border-slate-200 p-7 flex flex-col justify-between shadow-sm hover:shadow-md hover:border-teal/60 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2">
+        <article data-case="sunrise" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Open full breakdown: Sunrise Digital MFB and Pepagora" class="group cursor-pointer bg-white rounded-2xl border border-slate-200 p-5 sm:p-7 flex flex-col justify-between shadow-sm hover:shadow-md hover:border-teal/60 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2">
           <div>
             <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
               <span class="px-3 py-1 rounded-full bg-teal-light text-teal-dark text-xs font-semibold">Digital Banking &amp; B2B UX</span>
@@ -409,7 +423,7 @@
   </section>
 
   <!-- Professional Experience -->
-  <section id="experience" class="py-20 bg-white border-y border-slate-200/80 px-6">
+  <section id="experience" class="py-14 md:py-20 bg-white border-y border-slate-200/80 px-5 sm:px-6">
     <div class="max-w-5xl mx-auto">
       <div class="mb-12">
         <span class="text-xs font-bold uppercase tracking-wider text-teal">Career Track Record</span>
@@ -521,15 +535,15 @@
     </div>
   </section>
 
-  <!-- Core Skills, Tools & Education -->
-  <section id="skills" class="py-20 px-6">
-    <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-10">
+  <!-- Core Skills & Education -->
+  <section id="skills" class="py-14 md:py-20 px-5 sm:px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-10 items-start">
 
-      <!-- Core Skills & Tech Stack -->
+      <!-- Core CS Skills -->
       <div class="md:col-span-7 space-y-8">
         <div>
           <span class="text-xs font-bold uppercase tracking-wider text-teal">Capabilities</span>
-          <h2 class="text-2xl md:text-3xl font-bold text-navy mt-1">Core CS Skills &amp; Tech Stack</h2>
+          <h2 class="text-2xl md:text-3xl font-bold text-navy mt-1">Core CS Skills</h2>
         </div>
 
         <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-5">
@@ -546,20 +560,6 @@
               <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-navy">Executive Business Reviews (EBRs)</span>
               <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-navy">Knowledge Base &amp; Playbook Design</span>
               <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-navy">AI-Assisted Customer Support</span>
-            </div>
-          </div>
-
-          <div class="pt-4 border-t border-slate-100">
-            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">CRM, Analytics &amp; Remote Collaboration Tools</h3>
-            <div class="flex flex-wrap gap-2 text-xs font-semibold">
-              <span class="px-3 py-1.5 rounded-lg bg-navy text-white">HubSpot CRM &amp; Service Hub</span>
-              <span class="px-3 py-1.5 rounded-lg bg-navy text-white">Zendesk</span>
-              <span class="px-3 py-1.5 rounded-lg bg-navy text-white">Freshdesk</span>
-              <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-navy border border-slate-200">Mixpanel &amp; Zapier Workflows</span>
-              <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-navy border border-slate-200">Google Workspace (Sheets, Docs)</span>
-              <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-navy border border-slate-200">Microsoft Excel</span>
-              <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-navy border border-slate-200">Asana &amp; Trello</span>
-              <span class="px-3 py-1.5 rounded-lg bg-slate-100 text-navy border border-slate-200">Slack, Zoom &amp; Google Meet</span>
             </div>
           </div>
         </div>
@@ -611,7 +611,7 @@
   </section>
 
   <!-- Toolbox -->
-  <section id="toolbox" class="py-20 px-6 bg-white border-y border-slate-200/80 scroll-mt-16">
+  <section id="toolbox" class="py-14 md:py-20 px-5 sm:px-6 bg-white border-y border-slate-200/80 scroll-mt-16">
     <div class="max-w-6xl mx-auto">
       <div class="max-w-3xl mb-10">
         <span class="text-xs font-bold uppercase tracking-wider text-teal">Toolbox</span>
@@ -669,7 +669,7 @@
   </section>
 
   <!-- Contact / Footer -->
-  <footer id="contact" class="bg-navy text-white py-16 px-6">
+  <footer id="contact" class="bg-navy text-white py-12 md:py-16 px-5 sm:px-6">
     <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
       <div class="space-y-2">
         <span class="text-xs font-bold uppercase tracking-wider text-teal-light">Let's Connect</span>
@@ -677,19 +677,15 @@
         <p class="text-slate-300 max-w-xl text-sm leading-relaxed">
           Based in Abuja, Nigeria &bull; Open to Remote Customer Success Manager, Technical Account Manager, and Guided Onboarding roles across all time zones.
         </p>
-        <p class="text-xs text-slate-400 pt-1">
-          Phone: <a href="tel:+2348067616801" class="text-white hover:text-teal-light underline">+234 806 7616 801</a> &bull; Email: <a href="mailto:c.valeriekings@gmail.com" class="text-white hover:text-teal-light underline">c.valeriekings@gmail.com</a>
-        </p>
       </div>
-      <div class="flex flex-wrap gap-3.5">
-        <a href="mailto:c.valeriekings@gmail.com" class="px-6 py-3.5 rounded-xl bg-teal text-white font-semibold text-sm hover:bg-teal-dark transition shadow-sm">
+      <div class="flex flex-wrap md:flex-nowrap gap-3.5 w-full md:w-auto md:shrink-0">
+        <a href="mailto:c.valeriekings@gmail.com?subject=Hello%20Chinenye" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-teal text-white font-semibold text-sm hover:bg-teal-dark transition shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-navy">
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 7.5A2.5 2.5 0 015.5 5h13A2.5 2.5 0 0121 7.5v9a2.5 2.5 0 01-2.5 2.5h-13A2.5 2.5 0 013 16.5v-9z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3.5 7.5l7.6 5.7a1.6 1.6 0 001.8 0l7.6-5.7"/></svg>
           Email Me
         </a>
-        <a href="https://www.linkedin.com/in/cvkings" target="_blank" rel="noopener" class="px-6 py-3.5 rounded-xl bg-white/10 text-white font-semibold text-sm hover:bg-white/20 transition border border-white/15">
-          LinkedIn (in/cvkings)
-        </a>
-        <a href="tel:+2348067616801" class="px-6 py-3.5 rounded-xl bg-amber text-navy font-bold text-sm hover:bg-amber-400 transition">
-          Call / WhatsApp
+        <a href="https://www.linkedin.com/in/cvkings" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-white/10 text-white font-semibold text-sm hover:bg-white/20 transition border border-white/15">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" class="w-5 h-5 shrink-0" aria-hidden="true" focusable="false"><path fill="#0a66c2" d="M218.123 218.127h-37.931v-59.403c0-14.165-.253-32.4-19.728-32.4c-19.756 0-22.779 15.434-22.779 31.369v60.43h-37.93V95.967h36.413v16.694h.51a39.91 39.91 0 0 1 35.928-19.733c38.445 0 45.533 25.288 45.533 58.186zM56.955 79.27c-12.157.002-22.014-9.852-22.016-22.009s9.851-22.014 22.008-22.016c12.157-.003 22.014 9.851 22.016 22.008A22.013 22.013 0 0 1 56.955 79.27m18.966 138.858H37.95V95.967h37.97zM237.033.018H18.89C8.58-.098.125 8.161-.001 18.471v219.053c.122 10.315 8.576 18.582 18.89 18.474h218.144c10.336.128 18.823-8.139 18.966-18.474V18.454c-.147-10.33-8.635-18.588-18.966-18.453"/></svg>
+          Connect on LinkedIn
         </a>
       </div>
     </div>
@@ -699,6 +695,22 @@
     </div>
   </footer>
 
+
+  <script>
+    (function () {
+      var btn = document.getElementById('menu-btn'), menu = document.getElementById('mobile-menu');
+      var o = document.getElementById('menu-open'), c = document.getElementById('menu-close');
+      function set(open) {
+        menu.classList.toggle('hidden', !open);
+        o.classList.toggle('hidden', open); c.classList.toggle('hidden', !open);
+        btn.setAttribute('aria-expanded', open); btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      }
+      btn.addEventListener('click', function () { set(menu.classList.contains('hidden')); });
+      menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+      window.matchMedia('(min-width: 1024px)').addEventListener('change', function (e) { if (e.matches) set(false); });
+    })();
+  </script>
 
   <!-- Case Study Drawer -->
   <div id="cs-drawer" class="fixed inset-0 z-[60] hidden" role="dialog" aria-modal="true" aria-labelledby="cs-title">
